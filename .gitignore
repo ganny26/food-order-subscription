@@ -1,0 +1,49 @@
+# Gradle
+.gradle/
+build/
+*.jar
+*.war
+*.rar
+*.class
+
+# Kotlin
+*.kt.bak
+*.class
+*.log
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+
+# Environment
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Runtime
+*.pid
+*.pid.lock
+
+# Application
+application-local.yml
+logs/
